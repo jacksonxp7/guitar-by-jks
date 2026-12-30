@@ -1,0 +1,3578 @@
+{
+ "version": 1,
+ "songs": [
+  {
+   "id": "knockin",
+   "title": "Knockin' on Heaven's Door — intro/verso",
+   "artist": "Guns N' Roses",
+   "sub": "Preset Slash · Sol–Ré–Lá menor / Sol–Ré–Dó",
+   "preset": "Slash",
+   "bank": "direct",
+   "bpm": 70,
+   "color": "#ffb347",
+   "pos": 0,
+   "prog": [
+    [
+     7,
+     "maj"
+    ],
+    [
+     2,
+     "maj"
+    ],
+    [
+     9,
+     "min"
+    ],
+    [
+     9,
+     "min"
+    ],
+    [
+     7,
+     "maj"
+    ],
+    [
+     2,
+     "maj"
+    ],
+    [
+     0,
+     "maj"
+    ],
+    [
+     0,
+     "maj"
+    ]
+   ],
+   "desc": "O dedilhado do verso: G, D, Am e depois G, D, C. Afinação Eb no preset Slash, igual ao Guns.",
+   "youtubeId": "k04tX2fvh0o",
+   "startOffset": 0,
+   "notes": [
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     5,
+     2,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     5,
+     2,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ]
+   ],
+   "isolatedGuitarYoutubeId": "arRz_XfaRcI"
+  },
+  {
+   "id": "paradise",
+   "title": "Paradise City — intro limpa",
+   "artist": "Guns N' Roses",
+   "sub": "Preset Slash · arpejo limpo da abertura",
+   "preset": "Slash",
+   "bank": "direct",
+   "bpm": 100,
+   "color": "#ffb347",
+   "pos": 0,
+   "prog": [
+    [
+     7,
+     "maj"
+    ],
+    [
+     0,
+     "maj"
+    ],
+    [
+     7,
+     "maj"
+    ],
+    [
+     0,
+     "maj"
+    ]
+   ],
+   "desc": "Arpejo limpo de G e Cadd9 que abre a música, antes de explodir.",
+   "notes": [
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ]
+   ],
+   "youtubeId": "Rbm6GXllBiw",
+   "isolatedGuitarYoutubeId": "dA-upooIzfU"
+  },
+  {
+   "id": "jungle",
+   "title": "Welcome to the Jungle — riff",
+   "artist": "Guns N' Roses",
+   "sub": "Preset Slash · riff de entrada",
+   "preset": "Slash",
+   "bank": "direct",
+   "bpm": 123,
+   "color": "#ff6b5e",
+   "pos": 0,
+   "prog": [
+    [
+     9,
+     "maj"
+    ],
+    [
+     7,
+     "maj"
+    ],
+    [
+     2,
+     "maj"
+    ],
+    [
+     9,
+     "maj"
+    ]
+   ],
+   "desc": "Riff seco em Lá com as paradas clássicas.",
+   "notes": [
+    {
+     "chord": "A5",
+     "dur": 1
+    },
+    [
+     "p",
+     0.5
+    ],
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     1,
+     0,
+     0.5
+    ],
+    {
+     "chord": "G5",
+     "dur": 1
+    },
+    [
+     "p",
+     0.5
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     0,
+     5,
+     0.5
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    {
+     "chord": "A5",
+     "dur": 1
+    },
+    [
+     "p",
+     0.5
+    ],
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    {
+     "chord": "D5",
+     "dur": 1
+    },
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     5,
+     2,
+     0,
+     1
+    ]
+   ],
+   "youtubeId": "o1tj2zJ2Wvg",
+   "isolatedGuitarYoutubeId": "40l1rn19L0s"
+  },
+  {
+   "id": "nothing",
+   "title": "Nothing Else Matters — intro dedilhada",
+   "artist": "Metallica",
+   "sub": "Preset Limpo · dedilhado de Mi menor",
+   "preset": "Limpo",
+   "bank": "direct",
+   "bpm": 92,
+   "color": "#37e0c8",
+   "pos": 0,
+   "prog": [
+    [
+     4,
+     "min"
+    ],
+    [
+     2,
+     "maj"
+    ],
+    [
+     0,
+     "maj"
+    ],
+    [
+     7,
+     "maj"
+    ]
+   ],
+   "desc": "O dedilhado nas cordas soltas da intro, do jeito que o Hetfield toca.",
+   "notes": [
+    [
+     0,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     0,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     5,
+     2,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     0,
+     0,
+     2
+    ],
+    [
+     5,
+     0,
+     2,
+     0,
+     1
+    ]
+   ],
+   "youtubeId": "ozXZnwYTMbs"
+  },
+  {
+   "id": "master",
+   "title": "Master of Puppets — riff",
+   "artist": "Metallica",
+   "sub": "Preset Metallica · palm mute rápido",
+   "preset": "Metallica",
+   "bank": "dist2",
+   "bpm": 150,
+   "color": "#c9a0ff",
+   "pos": 0,
+   "prog": [
+    [
+     4,
+     "min"
+    ],
+    [
+     4,
+     "min"
+    ],
+    [
+     4,
+     "min"
+    ],
+    [
+     2,
+     "maj"
+    ]
+   ],
+   "desc": "Pedal de Mi com palm mute e os acentos do riff principal. Começa devagar no 0,5x!",
+   "notes": [
+    [
+     0,
+     0,
+     0.5,
+     0,
+     0,
+     0.9
+    ],
+    [
+     0,
+     0,
+     0.5,
+     0,
+     0,
+     0.75
+    ],
+    [
+     0,
+     0,
+     0.5,
+     0,
+     0,
+     0.9
+    ],
+    [
+     0,
+     3,
+     0.5,
+     0,
+     0,
+     0.98
+    ],
+    [
+     0,
+     0,
+     0.5,
+     0,
+     0,
+     0.9
+    ],
+    [
+     0,
+     0,
+     0.5,
+     0,
+     0,
+     0.75
+    ],
+    [
+     0,
+     2,
+     0.5,
+     0,
+     0,
+     0.95
+    ],
+    [
+     0,
+     1,
+     0.5,
+     0,
+     0,
+     0.92
+    ],
+    [
+     0,
+     0,
+     0.5,
+     0,
+     0,
+     0.9
+    ],
+    [
+     0,
+     0,
+     0.5,
+     0,
+     0,
+     0.75
+    ],
+    [
+     0,
+     0,
+     0.5,
+     0,
+     0,
+     0.9
+    ],
+    [
+     0,
+     3,
+     0.5,
+     0,
+     0,
+     0.98
+    ],
+    [
+     0,
+     0,
+     0.5,
+     0,
+     0,
+     0.9
+    ],
+    [
+     0,
+     5,
+     0.5,
+     0,
+     0,
+     0.98
+    ],
+    [
+     0,
+     3,
+     0.5,
+     0,
+     0,
+     0.95
+    ],
+    [
+     0,
+     2,
+     0.5,
+     0,
+     0,
+     0.92
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     2,
+     2,
+     0,
+     1
+    ]
+   ],
+   "youtubeId": "6xjJ2XIbGRk"
+  },
+  {
+   "id": "thunder",
+   "title": "Thunderstruck — intro",
+   "artist": "AC/DC",
+   "sub": "Preset Rock · hammer-on na corda Si",
+   "preset": "Rock",
+   "bank": "direct",
+   "bpm": 133,
+   "color": "#ffd76e",
+   "pos": 0,
+   "prog": [
+    [
+     11,
+     "maj"
+    ],
+    [
+     11,
+     "maj"
+    ],
+    [
+     4,
+     "maj"
+    ],
+    [
+     9,
+     "maj"
+    ]
+   ],
+   "desc": "O riff de uma corda só: Si solta martelando 4, 7, 5, 4... sem palhetar as notas do meio.",
+   "notes": [
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     4,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     7,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     5,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     4,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     4,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     7,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     5,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     4,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     4,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     7,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     5,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     4,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     4,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     7,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     5,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     4,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     4,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     7,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     9,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     7,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     5,
+     0.25
+    ],
+    [
+     4,
+     0,
+     0.25
+    ],
+    [
+     4,
+     4,
+     0.25
+    ],
+    [
+     4,
+     0,
+     1
+    ],
+    [
+     3,
+     2,
+     1
+    ],
+    [
+     2,
+     2,
+     2
+    ]
+   ],
+   "youtubeId": "v2AC41dglnM",
+   "isolatedGuitarYoutubeId": "VpAHQPj8JHI"
+  },
+  {
+   "id": "paranoid",
+   "title": "Paranoid — riff",
+   "artist": "Black Sabbath",
+   "sub": "Preset Rock · Mi–Sol–Ré–Lá",
+   "preset": "Rock",
+   "bank": "direct",
+   "bpm": 163,
+   "color": "#f5f2ea",
+   "pos": 0,
+   "prog": [
+    [
+     4,
+     "min"
+    ],
+    [
+     7,
+     "maj"
+    ],
+    [
+     2,
+     "maj"
+    ],
+    [
+     9,
+     "maj"
+    ]
+   ],
+   "desc": "Os power chords do riff mais direto do metal.",
+   "notes": [
+    {
+     "chord": "E5",
+     "dur": 2
+    },
+    {
+     "chord": "G5",
+     "dur": 2
+    },
+    {
+     "chord": "D5",
+     "dur": 2
+    },
+    {
+     "chord": "A5",
+     "dur": 2
+    },
+    {
+     "chord": "E5",
+     "dur": 2
+    },
+    {
+     "chord": "G5",
+     "dur": 2
+    },
+    {
+     "chord": "D5",
+     "dur": 1
+    },
+    {
+     "chord": "A5",
+     "dur": 1
+    },
+    {
+     "chord": "E5",
+     "dur": 4
+    }
+   ],
+   "youtubeId": "0qanF-91aJo",
+   "isolatedGuitarYoutubeId": "CFp4mbbVFvg"
+  },
+  {
+   "id": "smells",
+   "title": "Smells Like Teen Spirit — riff",
+   "artist": "Nirvana",
+   "sub": "Preset Rock · Fá–Si♭–Lá♭–Ré♭",
+   "preset": "Rock",
+   "bank": "dist1",
+   "bpm": 117,
+   "color": "#37d67a",
+   "pos": 1,
+   "prog": [
+    [
+     5,
+     "maj"
+    ],
+    [
+     10,
+     "maj"
+    ],
+    [
+     8,
+     "maj"
+    ],
+    [
+     1,
+     "maj"
+    ]
+   ],
+   "desc": "Os quatro acordes do refrão que mudaram os anos 90.",
+   "notes": [
+    {
+     "chord": "F5",
+     "dur": 2
+    },
+    {
+     "chord": "Bb",
+     "dur": 2
+    },
+    {
+     "chord": "Ab",
+     "dur": 2
+    },
+    {
+     "chord": "Db",
+     "dur": 2
+    },
+    {
+     "chord": "F5",
+     "dur": 2
+    },
+    {
+     "chord": "Bb",
+     "dur": 2
+    },
+    {
+     "chord": "Ab",
+     "dur": 2
+    },
+    {
+     "chord": "Db",
+     "dur": 2
+    }
+   ],
+   "youtubeId": "hTWKbfoikeg",
+   "isolatedGuitarYoutubeId": "G0gedCoT430"
+  },
+  {
+   "id": "californication",
+   "title": "Californication — intro",
+   "artist": "Red Hot Chili Peppers",
+   "sub": "Preset Funk Clean · Lá menor dedilhado",
+   "preset": "Funk Clean",
+   "bank": "direct",
+   "bpm": 96,
+   "color": "#ff6b5e",
+   "pos": 0,
+   "prog": [
+    [
+     9,
+     "min"
+    ],
+    [
+     5,
+     "maj"
+    ],
+    [
+     0,
+     "maj"
+    ],
+    [
+     7,
+     "maj"
+    ]
+   ],
+   "desc": "Intro dedilhada de Am–F–C–G, limpa e espaçosa.",
+   "notes": [
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     0,
+     1,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     3,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     1,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ]
+   ],
+   "youtubeId": "YlUKcNNmywk",
+   "isolatedGuitarYoutubeId": "aO-UCWGtcqs"
+  },
+  {
+   "id": "sultans",
+   "title": "Sultans of Swing — frase",
+   "artist": "Dire Straits",
+   "sub": "Preset Blues · Ré menor, dedos sem palheta",
+   "preset": "Blues",
+   "bank": "direct",
+   "bpm": 148,
+   "color": "#37e0c8",
+   "pos": 5,
+   "prog": [
+    [
+     2,
+     "min"
+    ],
+    [
+     0,
+     "maj"
+    ],
+    [
+     10,
+     "maj"
+    ],
+    [
+     9,
+     "maj"
+    ]
+   ],
+   "desc": "Frase pentatônica de Ré menor no espírito do Knopfler.",
+   "notes": [
+    [
+     5,
+     5,
+     0.5
+    ],
+    [
+     5,
+     8,
+     0.5
+    ],
+    [
+     4,
+     8,
+     0.5
+    ],
+    [
+     4,
+     5,
+     0.5
+    ],
+    [
+     3,
+     7,
+     1
+    ],
+    [
+     3,
+     5,
+     1
+    ],
+    [
+     2,
+     7,
+     1
+    ],
+    [
+     2,
+     5,
+     1
+    ],
+    [
+     5,
+     10,
+     1,
+     2,
+     1
+    ],
+    [
+     5,
+     8,
+     0.5
+    ],
+    [
+     4,
+     10,
+     0.5
+    ],
+    [
+     4,
+     8,
+     1
+    ],
+    [
+     3,
+     7,
+     2,
+     0,
+     1
+    ],
+    [
+     2,
+     5,
+     2
+    ]
+   ],
+   "youtubeId": "h0ffIJ7ZO4U",
+   "isolatedGuitarYoutubeId": "N98vZNesfwM"
+  },
+  {
+   "id": "wewill",
+   "title": "We Will Rock You — solo/riff",
+   "artist": "Queen",
+   "sub": "Preset Brian May · entra a guitarra",
+   "preset": "Brian May",
+   "bank": "direct",
+   "bpm": 81,
+   "color": "#c9a0ff",
+   "pos": 0,
+   "prog": [
+    [
+     4,
+     "min"
+    ],
+    [
+     9,
+     "maj"
+    ],
+    [
+     4,
+     "min"
+    ],
+    [
+     11,
+     "maj"
+    ]
+   ],
+   "desc": "O riff que entra depois da batida de palmas.",
+   "notes": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0.5
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0.5
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     0,
+     5,
+     1
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "youtubeId": "-tJYN-eG1zk",
+   "isolatedGuitarYoutubeId": "_04BuZzeUew"
+  },
+  {
+   "id": "wishyou",
+   "title": "Wish You Were Here — intro",
+   "artist": "Pink Floyd",
+   "sub": "Preset Gilmour · Sol–Mi menor",
+   "preset": "Gilmour",
+   "bank": "direct",
+   "bpm": 60,
+   "color": "#37e0c8",
+   "pos": 0,
+   "prog": [
+    [
+     7,
+     "maj"
+    ],
+    [
+     4,
+     "min"
+    ],
+    [
+     7,
+     "maj"
+    ],
+    [
+     9,
+     "maj"
+    ]
+   ],
+   "desc": "O riff acústico da intro: G, Em, G, A.",
+   "notes": [
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     0,
+     0,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     2,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     2,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ]
+   ],
+   "youtubeId": "K6qj09OHvjw",
+   "isolatedGuitarYoutubeId": "tYFawF_RFwY"
+  },
+  {
+   "id": "comfortably",
+   "title": "Comfortably Numb — começo do solo",
+   "artist": "Pink Floyd",
+   "sub": "Preset Gilmour · Si menor, bends longos",
+   "preset": "Gilmour",
+   "bank": "direct",
+   "bpm": 63,
+   "color": "#c9a0ff",
+   "pos": 7,
+   "prog": [
+    [
+     11,
+     "min"
+    ],
+    [
+     2,
+     "maj"
+    ],
+    [
+     9,
+     "maj"
+    ],
+    [
+     7,
+     "maj"
+    ]
+   ],
+   "desc": "As primeiras frases do solo mais famoso do Gilmour, com bend e vibrato.",
+   "notes": [
+    [
+     4,
+     10,
+     2,
+     2,
+     1
+    ],
+    [
+     4,
+     7,
+     1
+    ],
+    [
+     3,
+     9,
+     2,
+     0,
+     1
+    ],
+    [
+     "p",
+     0.5
+    ],
+    [
+     3,
+     7,
+     0.5
+    ],
+    [
+     3,
+     9,
+     0.5
+    ],
+    [
+     4,
+     7,
+     1
+    ],
+    [
+     4,
+     10,
+     2,
+     2,
+     1
+    ],
+    [
+     5,
+     7,
+     1
+    ],
+    [
+     5,
+     10,
+     3,
+     0,
+     1
+    ],
+    [
+     "p",
+     0.5
+    ],
+    [
+     5,
+     12,
+     1.5,
+     0,
+     1
+    ],
+    [
+     5,
+     10,
+     1
+    ],
+    [
+     4,
+     12,
+     1
+    ],
+    [
+     4,
+     10,
+     2,
+     0,
+     1
+    ]
+   ],
+   "youtubeId": "_FrOQC-zEog",
+   "isolatedGuitarYoutubeId": "ZVchk2X9tKM"
+  },
+  {
+   "id": "tempoperdido",
+   "title": "Tempo Perdido — intro",
+   "artist": "Legião Urbana",
+   "sub": "Preset Limpo · Lá menor dedilhado",
+   "preset": "Limpo",
+   "bank": "direct",
+   "bpm": 112,
+   "color": "#37d67a",
+   "pos": 0,
+   "prog": [
+    [
+     9,
+     "min"
+    ],
+    [
+     5,
+     "maj"
+    ],
+    [
+     0,
+     "maj"
+    ],
+    [
+     7,
+     "maj"
+    ]
+   ],
+   "desc": "Dedilhado da intro em Am–F–C–G.",
+   "notes": [
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     0,
+     1,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     3,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     1,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     0,
+     1,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     3,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     1,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ]
+   ],
+   "youtubeId": "tI9kSZgMLsc"
+  },
+  {
+   "id": "primeiros",
+   "title": "Primeiros Erros — intro",
+   "artist": "Capital Inicial",
+   "sub": "Preset Rock · riff de entrada",
+   "preset": "Rock",
+   "bank": "direct",
+   "bpm": 130,
+   "color": "#ffd76e",
+   "pos": 0,
+   "prog": [
+    [
+     4,
+     "maj"
+    ],
+    [
+     9,
+     "maj"
+    ],
+    [
+     11,
+     "maj"
+    ],
+    [
+     4,
+     "maj"
+    ]
+   ],
+   "desc": "Riff de entrada em Mi maior.",
+   "notes": [
+    [
+     0,
+     0,
+     0.5
+    ],
+    [
+     0,
+     0,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     2,
+     1,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0.5
+    ],
+    [
+     0,
+     0,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     0,
+     4,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "youtubeId": "jabmx3QoJGA"
+  },
+  {
+   "id": "loucos",
+   "title": "Só os Loucos Sabem — acordes",
+   "artist": "Charlie Brown Jr.",
+   "sub": "Preset Limpo · dedilhado do verso",
+   "preset": "Limpo",
+   "bank": "direct",
+   "bpm": 92,
+   "color": "#37e0c8",
+   "pos": 0,
+   "prog": [
+    [
+     0,
+     "maj"
+    ],
+    [
+     7,
+     "maj"
+    ],
+    [
+     9,
+     "min"
+    ],
+    [
+     5,
+     "maj"
+    ]
+   ],
+   "desc": "Dedilhado de C–G–Am–F do verso.",
+   "notes": [
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     0,
+     1,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     3,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     1,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ]
+   ],
+   "youtubeId": "JRJj4z-prvM"
+  },
+  {
+   "id": "garotanacional",
+   "title": "Garota Nacional — riff",
+   "artist": "Skank",
+   "sub": "Preset Funk Clean · batida reggae/pop",
+   "preset": "Funk Clean",
+   "bank": "direct",
+   "bpm": 100,
+   "color": "#37d67a",
+   "pos": 0,
+   "prog": [
+    [
+     9,
+     "maj"
+    ],
+    [
+     4,
+     "maj"
+    ],
+    [
+     6,
+     "min"
+    ],
+    [
+     2,
+     "maj"
+    ]
+   ],
+   "desc": "Acordes com batida seca no estilo da música.",
+   "notes": [
+    {
+     "chord": "A",
+     "dur": 1
+    },
+    [
+     "p",
+     0.5
+    ],
+    {
+     "chord": "A",
+     "dur": 0.5
+    },
+    {
+     "chord": "E",
+     "dur": 1
+    },
+    [
+     "p",
+     0.5
+    ],
+    {
+     "chord": "E",
+     "dur": 0.5
+    },
+    {
+     "chord": "F#m",
+     "dur": 1
+    },
+    [
+     "p",
+     0.5
+    ],
+    {
+     "chord": "F#m",
+     "dur": 0.5
+    },
+    {
+     "chord": "D",
+     "dur": 2
+    },
+    {
+     "chord": "A",
+     "dur": 2
+    }
+   ],
+   "youtubeId": "DjPtwYunRq4"
+  },
+  {
+   "id": "diasmelhores",
+   "title": "Dias Melhores — acordes",
+   "artist": "Jota Quest",
+   "sub": "Preset Limpo · verso dedilhado",
+   "preset": "Limpo",
+   "bank": "direct",
+   "bpm": 84,
+   "color": "#ffb347",
+   "pos": 0,
+   "prog": [
+    [
+     7,
+     "maj"
+    ],
+    [
+     2,
+     "maj"
+    ],
+    [
+     4,
+     "min"
+    ],
+    [
+     0,
+     "maj"
+    ]
+   ],
+   "desc": "G–D–Em–C dedilhado, clima da música.",
+   "notes": [
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     5,
+     2,
+     0.5
+    ],
+    [
+     4,
+     3,
+     0.5
+    ],
+    [
+     3,
+     2,
+     0.5
+    ],
+    [
+     0,
+     0,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ]
+   ],
+   "youtubeId": "LXX8XSEVc0U"
+  },
+  {
+   "id": "maluco",
+   "title": "Maluco Beleza — intro",
+   "artist": "Raul Seixas",
+   "sub": "Preset Rock · Mi–Lá–Si",
+   "preset": "Rock",
+   "bank": "direct",
+   "bpm": 120,
+   "color": "#ff6b5e",
+   "pos": 0,
+   "prog": [
+    [
+     4,
+     "maj"
+    ],
+    [
+     9,
+     "maj"
+    ],
+    [
+     11,
+     "maj"
+    ],
+    [
+     4,
+     "maj"
+    ]
+   ],
+   "desc": "Os acordes da intro do Raulzito.",
+   "notes": [
+    {
+     "chord": "E",
+     "dur": 2
+    },
+    {
+     "chord": "A",
+     "dur": 2
+    },
+    {
+     "chord": "B",
+     "dur": 2
+    },
+    {
+     "chord": "E",
+     "dur": 2
+    },
+    {
+     "chord": "E",
+     "dur": 2
+    },
+    {
+     "chord": "A",
+     "dur": 2
+    },
+    {
+     "chord": "B",
+     "dur": 1
+    },
+    {
+     "chord": "A",
+     "dur": 1
+    },
+    {
+     "chord": "E",
+     "dur": 4
+    }
+   ],
+   "youtubeId": "jAdIZ_xa9II"
+  },
+  {
+   "id": "gostava",
+   "title": "Gostava Tanto de Você — acordes",
+   "artist": "Tim Maia",
+   "sub": "Preset Jazz Clean · Ré menor 7",
+   "preset": "Jazz Clean",
+   "bank": "jazz",
+   "bpm": 76,
+   "color": "#c9a0ff",
+   "pos": 0,
+   "prog": [
+    [
+     2,
+     "min7"
+    ],
+    [
+     7,
+     "7"
+    ],
+    [
+     0,
+     "maj7"
+    ],
+    [
+     0,
+     "maj7"
+    ]
+   ],
+   "desc": "Dm7–G7–Cmaj7, o balanço soul do Tim Maia.",
+   "notes": [
+    {
+     "chord": "Dm7",
+     "dur": 2
+    },
+    {
+     "chord": "G7",
+     "dur": 2
+    },
+    {
+     "chord": "Cmaj7",
+     "dur": 4
+    },
+    {
+     "chord": "Dm7",
+     "dur": 2
+    },
+    {
+     "chord": "G7",
+     "dur": 2
+    },
+    {
+     "chord": "Cmaj7",
+     "dur": 4
+    }
+   ],
+   "youtubeId": "cxSzri346W0"
+  },
+  {
+   "id": "masquenada",
+   "title": "Mas Que Nada — riff",
+   "artist": "Jorge Ben Jor",
+   "sub": "Preset Funk Clean · Mi menor",
+   "preset": "Funk Clean",
+   "bank": "direct",
+   "bpm": 124,
+   "color": "#37d67a",
+   "pos": 0,
+   "prog": [
+    [
+     4,
+     "min"
+    ],
+    [
+     9,
+     "maj"
+    ],
+    [
+     4,
+     "min"
+    ],
+    [
+     11,
+     "7"
+    ]
+   ],
+   "desc": "Riff de Em–A com batida brasileira.",
+   "notes": [
+    {
+     "chord": "Em",
+     "dur": 1
+    },
+    [
+     "p",
+     0.5
+    ],
+    {
+     "chord": "Em",
+     "dur": 0.5
+    },
+    {
+     "chord": "A",
+     "dur": 1
+    },
+    [
+     "p",
+     0.5
+    ],
+    {
+     "chord": "A",
+     "dur": 0.5
+    },
+    {
+     "chord": "Em",
+     "dur": 1
+    },
+    [
+     "p",
+     0.5
+    ],
+    {
+     "chord": "Em",
+     "dur": 0.5
+    },
+    {
+     "chord": "B7",
+     "dur": 2
+    },
+    {
+     "chord": "Em",
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "meuerro",
+   "title": "Meu Erro — intro",
+   "artist": "Os Paralamas do Sucesso",
+   "sub": "Preset Rock · riff de entrada",
+   "preset": "Rock",
+   "bank": "direct",
+   "bpm": 132,
+   "color": "#ffd76e",
+   "pos": 0,
+   "prog": [
+    [
+     9,
+     "min"
+    ],
+    [
+     7,
+     "maj"
+    ],
+    [
+     5,
+     "maj"
+    ],
+    [
+     4,
+     "maj"
+    ]
+   ],
+   "desc": "Riff de entrada em Lá menor.",
+   "notes": [
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     1,
+     5,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     0,
+     5,
+     0.5
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     1,
+     5,
+     0.5
+    ],
+    [
+     1,
+     7,
+     0.5
+    ],
+    [
+     1,
+     5,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     0,
+     2
+    ]
+   ],
+   "youtubeId": "jkDLGRNIEYM"
+  },
+  {
+   "id": "zombie",
+   "title": "Zombie — acordes",
+   "artist": "The Cranberries",
+   "sub": "Preset Rock · Mi menor–Dó–Sol–Ré",
+   "preset": "Rock",
+   "bank": "direct",
+   "bpm": 84,
+   "color": "#f5f2ea",
+   "pos": 0,
+   "prog": [
+    [
+     4,
+     "min"
+    ],
+    [
+     0,
+     "maj"
+    ],
+    [
+     7,
+     "maj"
+    ],
+    [
+     2,
+     "maj"
+    ]
+   ],
+   "desc": "Os quatro acordes pesados do refrão.",
+   "notes": [
+    {
+     "chord": "Em",
+     "dur": 2
+    },
+    {
+     "chord": "C",
+     "dur": 2
+    },
+    {
+     "chord": "G",
+     "dur": 2
+    },
+    {
+     "chord": "D",
+     "dur": 2
+    },
+    {
+     "chord": "Em",
+     "dur": 2
+    },
+    {
+     "chord": "C",
+     "dur": 2
+    },
+    {
+     "chord": "G",
+     "dur": 2
+    },
+    {
+     "chord": "D",
+     "dur": 2
+    }
+   ],
+   "youtubeId": "6Ejga4kJUts",
+   "isolatedGuitarYoutubeId": "7pBy70vxC8c"
+  },
+  {
+   "id": "creep",
+   "title": "Creep — intro dedilhada",
+   "artist": "Radiohead",
+   "sub": "Preset Limpo · Sol–Si–Dó–Dó menor",
+   "preset": "Limpo",
+   "bank": "direct",
+   "bpm": 92,
+   "color": "#37e0c8",
+   "pos": 0,
+   "prog": [
+    [
+     7,
+     "maj"
+    ],
+    [
+     11,
+     "maj"
+    ],
+    [
+     0,
+     "maj"
+    ],
+    [
+     0,
+     "min"
+    ]
+   ],
+   "desc": "Dedilhado da intro: G, B, C, Cm.",
+   "notes": [
+    [
+     0,
+     3,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     0,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     1,
+     2,
+     0.5
+    ],
+    [
+     2,
+     4,
+     0.5
+    ],
+    [
+     3,
+     4,
+     0.5
+    ],
+    [
+     4,
+     4,
+     0.5
+    ],
+    [
+     5,
+     2,
+     0.5
+    ],
+    [
+     4,
+     4,
+     0.5
+    ],
+    [
+     3,
+     4,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     2,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     5,
+     0,
+     0.5
+    ],
+    [
+     4,
+     1,
+     0.5
+    ],
+    [
+     3,
+     0,
+     0.5
+    ],
+    [
+     1,
+     3,
+     0.5
+    ],
+    [
+     2,
+     5,
+     0.5
+    ],
+    [
+     3,
+     5,
+     0.5
+    ],
+    [
+     4,
+     4,
+     0.5
+    ],
+    [
+     5,
+     3,
+     0.5
+    ],
+    [
+     4,
+     4,
+     0.5
+    ],
+    [
+     3,
+     5,
+     0.5
+    ]
+   ],
+   "youtubeId": "XFkzRNyygfk",
+   "isolatedGuitarYoutubeId": "uxV4_ab6RDk"
+  },
+  {
+   "id": "november",
+   "isolatedGuitarYoutubeId": "CcPUZXnx_i8",
+   "youtubeId": "8SbUC-UaAxE"
+  },
+  {
+   "id": "bohemian",
+   "youtubeId": "fJ9rUzIMcZQ",
+   "isolatedGuitarYoutubeId": "mifyQDWztiI"
+  },
+  {
+   "id": "sweet",
+   "youtubeId": "1w7OgIMMRc4",
+   "isolatedGuitarYoutubeId": "rNDuYyg7yyw"
+  },
+  {
+   "id": "anastasia",
+   "youtubeId": "sWljWFSdx_g"
+  },
+  {
+   "id": "smoke",
+   "youtubeId": "Q2FzZSBD5LE",
+   "isolatedGuitarYoutubeId": "ANPEZck9d9A"
+  },
+  {
+   "id": "seven",
+   "youtubeId": "0J2QdDbelmY",
+   "isolatedGuitarYoutubeId": "polg8g9plf0"
+  },
+  {
+   "id": "come",
+   "youtubeId": "vabnZ9-ex7o",
+   "isolatedGuitarYoutubeId": "nA0btFqbg04"
+  },
+  {
+   "id": "sandman",
+   "youtubeId": "CD-E-LDc384",
+   "isolatedGuitarYoutubeId": "wJ-9UNgqxM0"
+  },
+  {
+   "id": "highway",
+   "youtubeId": "l482T0yNkeo",
+   "isolatedGuitarYoutubeId": "5P5pu5sW8Fs"
+  },
+  {
+   "id": "backinblack",
+   "youtubeId": "pAgnJDJN4VA",
+   "isolatedGuitarYoutubeId": "Aqw2FZnC38o"
+  },
+  {
+   "id": "hotel",
+   "isolatedGuitarYoutubeId": "CA5CTbaXFqg",
+   "youtubeId": "811QZGDysx0"
+  },
+  {
+   "id": "stairway",
+   "youtubeId": "QkF3oxziUI4",
+   "isolatedGuitarYoutubeId": "U6h9VXwrL68"
+  },
+  {
+   "id": "ipanema",
+   "youtubeId": "KJzBxJ8ExRk"
+  }
+ ]
+}
